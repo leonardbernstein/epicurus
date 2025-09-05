@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Epicurus → THC → Marx → Ukubona → R&R (Staten Island)</title>
+  <style>
+    :root{
+      --ink:#0b1220; --muted:#64748b; --paper:#fff; --bg:#0f172a;
+      --line:#7dd3fc; --line2:#a78bfa; --node:#111827; --halo:rgba(125,211,252,.25);
+      --shadow:0 30px 80px -30px rgba(0,0,0,.45);
+    }
+    html,body{height:100%}
+    body{margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Inter", Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; color:var(--ink); background:linear-gradient(180deg,#0b1022,#0b1224 35%,#0c142a)}
+    .wrap{max-width:1100px; margin:0 auto; padding:28px 20px 60px}
+    h1{margin:8px 0 4px; font-weight:700; letter-spacing:.2px; color:#e5e7eb}
+    .sub{color:#cbd5e1; margin:0 0 22px; opacity:.9}
+    .card{background:var(--paper); border-radius:20px; box-shadow:var(--shadow); padding:18px;}
+
+    /* SVG container keeps aspect and centers */
+    .viz{background: radial-gradient(1200px 600px at 50% -200px, rgba(180,200,255,.15), transparent 60%);
+         border-radius:18px; padding:10px;}
+    .legend{display:grid; gap:12px; grid-template-columns: repeat(5, minmax(120px,1fr)); margin-top:14px;}
+    .legend .item{background:#0b1220; color:#e5e7eb; border:1px solid rgba(255,255,255,.06); border-radius:14px; padding:10px 12px}
+    .legend .k{font-size:.8rem; opacity:.9}
+    .legend .v{font-size:.92rem; font-weight:600}
+
+    .caption{color:#e5e7eb; opacity:.9; font-size:.95rem; margin:14px 2px 0}
+    .note{color:#94a3b8; font-size:.85rem; margin-top:6px}
+
+    @media (max-width:840px){
+      .legend{grid-template-columns: repeat(2, minmax(120px,1fr));}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Epicurus → THC → Marx → Ukubona → R&amp;R</h1>
+    <p class="sub">Ukubona neuron-triangle, extended to a five-node loop (Staten Island as lived locus).</p>
+
+    <div class="viz card" role="img" aria-label="SVG diagram linking Epicurus to THC to Marx to Ukubona to R and R in a loop">
+      <svg viewBox="0 0 800 520" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="neuroGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#7dd3fc"/>
+            <stop offset="100%" stop-color="#c4b5fd"/>
+          </linearGradient>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".35"/>
+          </filter>
+          <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+            <path d="M0,0 L10,5 L0,10 Z" fill="#93c5fd"/>
+          </marker>
+          <style><![CDATA[
+            .edge{stroke:url(#neuroGrad); stroke-width:3.5; fill:none; marker-end:url(#arrow);}
+            .edge.loop{stroke-dasharray:6 6; opacity:.85}
+            .node circle{fill:#0b1220; stroke:#1f2937; stroke-width:1.5; filter:url(#shadow)}
+            .node text{fill:#e5e7eb; font-weight:700; text-anchor:middle;}
+            .node .sub{fill:#cbd5e1; font-weight:500; font-size:12px}
+          ]]></style>
+        </defs>
+
+        <!-- Edges (clockwise loop) -->
+        <path class="edge" d="M400,70 C520,60 620,110 650,165"/>
+        <path class="edge" d="M650,165 C700,260 630,350 565,380"/>
+        <path class="edge" d="M565,380 C410,470 330,470 235,380"/>
+        <path class="edge" d="M235,380 C170,350 120,260 150,165"/>
+        <path class="edge loop" d="M150,165 C220,60 300,50 400,70"/>
+
+        <!-- Nodes -->
+        <g class="node" transform="translate(400,70)">
+          <circle r="56"/>
+          <text y="-2">Epicurus</text>
+          <text class="sub" y="16">Appetite as signal</text>
+        </g>
+
+        <g class="node" transform="translate(650,165)">
+          <circle r="56"/>
+          <text y="-2">THC</text>
+          <text class="sub" y="16">Time dilation · Prosody</text>
+        </g>
+
+        <g class="node" transform="translate(565,380)">
+          <circle r="56"/>
+          <text y="-2">Marx</text>
+          <text class="sub" y="16">De-fetishize appetite</text>
+        </g>
+
+        <g class="node" transform="translate(235,380)">
+          <circle r="56"/>
+          <text y="-2">Ukubona</text>
+          <text class="sub" y="16">“to see” (isiZulu)</text>
+        </g>
+
+        <g class="node" transform="translate(150,165)">
+          <circle r="56"/>
+          <text y="-2">R &amp; R</text>
+          <text class="sub" y="16">Staten Island</text>
+        </g>
+      </svg>
+    </div>
+
+    <p class="caption">Circuit intuition: <strong>Epicurus</strong> (natural appetite) → <strong>THC</strong> (aestheticized sensation & slowed time) → <strong>Marx</strong> (anti‑alienation critique) → <strong>Ukubona</strong> (to see, integrate, witness) → <strong>R&amp;R</strong> (lived locus & reset) ↺ back to Epicurus.</p>
+    <p class="note">Drop this block into your Jekyll page body, or serve as a standalone page. No external dependencies.</p>
+
+    <div class="legend">
+      <div class="item"><div class="k">Epicurus</div><div class="v">Bread · water · figs → clarity</div></div>
+      <div class="item"><div class="k">THC</div><div class="v">Prosody of sensation; slowed time</div></div>
+      <div class="item"><div class="k">Marx</div><div class="v">Undo commodity capture of desire</div></div>
+      <div class="item"><div class="k">Ukubona</div><div class="v">isiZulu: “to see / witness”</div></div>
+      <div class="item"><div class="k">R &amp; R</div><div class="v">Staten Island: rest & recursion</div></div>
+    </div>
+  </div>
+</body>
+</html>
